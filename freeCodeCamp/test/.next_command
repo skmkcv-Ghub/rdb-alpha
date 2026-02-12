@@ -40,3 +40,4 @@ echo hello terminal
 pwd
 pwd
 ls --color=auto
+cd freeCodeCamp
