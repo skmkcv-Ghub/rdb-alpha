@@ -89,3 +89,4 @@ remdir styles.css
 rmdr styles.css
 --help
 touch index.js
+touch .gitignore
