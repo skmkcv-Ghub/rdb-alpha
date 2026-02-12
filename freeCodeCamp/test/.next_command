@@ -219,3 +219,4 @@ ls --color=auto
 mv pacakage.json package.json
 touch server.js
 touch README.md
+ls --color=auto
