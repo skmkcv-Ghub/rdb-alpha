@@ -121,3 +121,4 @@ rm codeAlly.svg
 ls --color=auto
 cp header.png images
 cp footer.jpeg images
+cd images
