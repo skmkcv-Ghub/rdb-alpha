@@ -183,3 +183,6 @@ mv /images/footer.jpeg /client/assets/images/
 mv ./images/footer.jpeg ./client/assets/images/
 find
 rmdir ./images
+rm /images/background.jpg
+find -name background.jpg
+rm ./images/background.jpg
