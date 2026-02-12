@@ -100,3 +100,4 @@ touch footer.jpeg
 ks
 ls --color=auto
 touch roboto.font
+touch lato.font
