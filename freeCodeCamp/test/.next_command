@@ -97,3 +97,5 @@ cd .
 touch background.jpg
 touch header.png
 touch footer.jpeg
+ks
+ls --color=auto
