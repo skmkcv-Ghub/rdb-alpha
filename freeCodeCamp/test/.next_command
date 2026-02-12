@@ -193,3 +193,5 @@ find -name assets
 mkdir ./client/assets/icons
 mv CodeAlly.svg ./client/assets/icons/
 find
+find ./client/assets/icons/
+mv CodeRoad.svg ./client/assets/icons/
