@@ -189,3 +189,5 @@ rm ./images/background.jpg
 rmdir ./images
 find
 ls --color=auto
+find -name assets
+mkdir ./client/assets/icons
