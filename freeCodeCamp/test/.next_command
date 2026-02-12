@@ -154,3 +154,6 @@ find
 find client
 find --help
 find -name index.html
+find -name images
+find -name src
+find -name styles.css
