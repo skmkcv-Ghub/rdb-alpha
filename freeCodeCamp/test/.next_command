@@ -90,3 +90,4 @@ rmdr styles.css
 --help
 touch index.js
 touch .gitignore
+ls --color=auto
